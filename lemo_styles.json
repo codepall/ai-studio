@@ -1,0 +1,1883 @@
+[
+  {
+    "slug": "caption-news",
+    "num": "01",
+    "name": "Berita Teks Besar (Caption News)",
+    "short_name": "Berita Teks Besar",
+    "en": "Caption News",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Video berita vertikal berkecepatan tinggi dengan teks tebal & penyorot data.",
+    "ref_line": "America lost 1.3 million bee colonies, yet the count rose 6 %: a news short that works with the sound off.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/caption-news.jpg"
+  },
+  {
+    "slug": "newsreel",
+    "num": "02",
+    "name": "Kilas Berita 1920-an (1920s Newsreel)",
+    "short_name": "Kilas Berita 1920-an",
+    "en": "1920s Newsreel",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Gaya arsip hitam-putih klasik dengan bingkai film tua dan judul kartu vintage.",
+    "ref_line": "1926: the papers say the Charleston will ruin America's knees; at Ford's own picnic the kids dance it anyway.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/newsreel.jpg"
+  },
+  {
+    "slug": "countdown",
+    "num": "03",
+    "name": "Layar Terbelah Hitung Mundur (Live Countdown Split-screen)",
+    "short_name": "Layar Terbelah Hitung Mundur",
+    "en": "Live Countdown Split-screen",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Visual split-screen dinamis dengan pengatur waktu berjalan dan perbandingan cepat.",
+    "ref_line": "The last minute of the Artemis II launch, uncut: one cell opens to nine, and they merge into one at ignition.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/countdown.jpg"
+  },
+  {
+    "slug": "city-symphony",
+    "num": "04",
+    "name": "Simfoni Kota Cepat (City Symphony)",
+    "short_name": "Simfoni Kota Cepat",
+    "en": "City Symphony",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Montase ritmis suasana kota dari pagi hingga malam dengan gerak berirama.",
+    "ref_line": "One day in New York in time-lapse: rivers of light, a grid on the sixteenths, 1899 beside today.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/city-symphony.jpg"
+  },
+  {
+    "slug": "visual-investigation",
+    "num": "05",
+    "name": "Investigasi Visual Forensik (Visual Investigation)",
+    "short_name": "Investigasi Visual Forensik",
+    "en": "Visual Investigation",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Rekonstruksi kejadian ala jurnalisme investigasi dengan garis ukur, peta & bukti.",
+    "ref_line": "Newsreel, photos, testimony and the 1937 inquiry on one clock: five sources point to the same spot.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/visual-investigation.jpg"
+  },
+  {
+    "slug": "kino-montage",
+    "num": "06",
+    "name": "Montase Konstruktivis (Constructivist Montage)",
+    "short_name": "Montase Konstruktivis",
+    "en": "Constructivist Montage",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Komposisi diagonal berani merah-hitam-krem ala poster film klasik.",
+    "ref_line": "The Empire State's 1931 brochure credits its builders; the site film and Hine's photos answer: 2,500 a day.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/kino-montage.jpg"
+  },
+  {
+    "slug": "telestrator",
+    "num": "07",
+    "name": "Papan Taktik Olahraga (Sports Telestrator)",
+    "short_name": "Papan Taktik Olahraga",
+    "en": "Sports Telestrator",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Corat-coret panah strategi dan lingkaran sorot langsung di atas adegan beku.",
+    "ref_line": "Down 3–0 at half-time, Fenerbahçe scored three in 12 minutes: freeze, draw, split screen, shot map.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/telestrator.jpg"
+  },
+  {
+    "slug": "news-package",
+    "num": "08",
+    "name": "Paket Berita TV Modern (Broadcast News Package)",
+    "short_name": "Paket Berita TV Modern",
+    "en": "Broadcast News Package",
+    "cat_id": "Edit & Dokumenter",
+    "cat_en": "Edit & Documentary",
+    "desc": "Grafis lower-third tajam, ticker berita, dan kartu statistik siaran TV.",
+    "ref_line": "Four AI stories from one week in a full on-air package: rundown, headline strap, price board, spec card.",
+    "palette": [
+      "#0b1120",
+      "#38bdf8",
+      "#facc15",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0b1120\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" rx=\"10\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.5\"/><rect x=\"26\" y=\"28\" width=\"120\" height=\"72\" rx=\"6\" fill=\"#38bdf8\" opacity=\"0.22\"/><rect x=\"160\" y=\"28\" width=\"134\" height=\"14\" rx=\"4\" fill=\"#facc15\"/><rect x=\"160\" y=\"52\" width=\"96\" height=\"10\" rx=\"4\" fill=\"#f8fafc\" opacity=\"0.45\"/><rect x=\"26\" y=\"116\" width=\"268\" height=\"32\" rx=\"6\" fill=\"#facc15\" opacity=\"0.9\"/><rect x=\"40\" y=\"128\" width=\"160\" height=\"8\" rx=\"4\" fill=\"#0b1120\"/></svg>",
+    "preview_img": "/style-previews/news-package.jpg"
+  },
+  {
+    "slug": "crayon-book",
+    "num": "09",
+    "name": "Buku Gambar Krayon (Crayon Picture Book)",
+    "short_name": "Buku Gambar Krayon",
+    "en": "Crayon Picture Book",
+    "cat_id": "Lukisan & Ilustrasi",
+    "cat_en": "Painting & Illustration",
+    "desc": "Ilustrasi hangat bertekstur krayon anak dengan warna ceria & garis organik.",
+    "ref_line": "The moon can't sleep, so a little girl climbs onto the roof to sing it a lullaby.",
+    "palette": [
+      "#24192b",
+      "#fb7185",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#24192b\"/><circle cx=\"124\" cy=\"85\" r=\"53\" fill=\"#fb7185\" opacity=\"0.38\"/><circle cx=\"179\" cy=\"97\" r=\"45\" fill=\"#fde047\" opacity=\"0.38\"/><path d=\"M0 134 Q90 88 180 124 T320 108 L320 180 L0 180 Z\" fill=\"#fb7185\" opacity=\"0.55\"/><path d=\"M0 152 Q120 120 220 148 T320 135 L320 180 L0 180 Z\" fill=\"#fde047\" opacity=\"0.4\"/></svg>",
+    "preview_img": "/style-previews/crayon-book.jpg"
+  },
+  {
+    "slug": "watercolor",
+    "num": "10",
+    "name": "Sapuan Cat Air (Watercolor Brush)",
+    "short_name": "Sapuan Cat Air",
+    "en": "Watercolor Brush",
+    "cat_id": "Lukisan & Ilustrasi",
+    "cat_en": "Painting & Illustration",
+    "desc": "Lapisan warna transparan lembut dengan tepian kuas basah yang mengalir.",
+    "ref_line": "Follow the rain from Australia's red desert heart to its green coast in one unbroken painted walk.",
+    "palette": [
+      "#24192b",
+      "#fb7185",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#24192b\"/><circle cx=\"185\" cy=\"70\" r=\"49\" fill=\"#fb7185\" opacity=\"0.38\"/><circle cx=\"240\" cy=\"82\" r=\"41\" fill=\"#fde047\" opacity=\"0.38\"/><path d=\"M0 134 Q90 88 180 124 T320 108 L320 180 L0 180 Z\" fill=\"#fb7185\" opacity=\"0.55\"/><path d=\"M0 152 Q120 120 220 148 T320 135 L320 180 L0 180 Z\" fill=\"#fde047\" opacity=\"0.4\"/></svg>",
+    "preview_img": "/style-previews/watercolor.jpg"
+  },
+  {
+    "slug": "impasto",
+    "num": "11",
+    "name": "Cat Minyak Impasto (Impasto Oil Painting)",
+    "short_name": "Cat Minyak Impasto",
+    "en": "Impasto Oil Painting",
+    "cat_id": "Lukisan & Ilustrasi",
+    "cat_en": "Painting & Illustration",
+    "desc": "Sapuan kuas cat minyak tebal bertekstur dramatis dan pantulan cahaya kaya.",
+    "ref_line": "In a grey, rainy square one red umbrella opens, and a waltz paints the whole plaza in colour.",
+    "palette": [
+      "#24192b",
+      "#fb7185",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#24192b\"/><circle cx=\"118\" cy=\"73\" r=\"56\" fill=\"#fb7185\" opacity=\"0.38\"/><circle cx=\"173\" cy=\"85\" r=\"48\" fill=\"#fde047\" opacity=\"0.38\"/><path d=\"M0 134 Q90 88 180 124 T320 108 L320 180 L0 180 Z\" fill=\"#fb7185\" opacity=\"0.55\"/><path d=\"M0 152 Q120 120 220 148 T320 135 L320 180 L0 180 Z\" fill=\"#fde047\" opacity=\"0.4\"/></svg>",
+    "preview_img": "/style-previews/impasto.jpg"
+  },
+  {
+    "slug": "urban-sketch",
+    "num": "12",
+    "name": "Sketsa Kota Pena & Cat (Urban Sketch · Pen & Wash)",
+    "short_name": "Sketsa Kota Pena & Cat",
+    "en": "Urban Sketch · Pen & Wash",
+    "cat_id": "Lukisan & Ilustrasi",
+    "cat_en": "Painting & Illustration",
+    "desc": "Garis tinta arsitektur bebas dipadu sapuan warna tipis ala buku sketsa.",
+    "ref_line": "A park that is only a pen sketch; wherever the wind carries her straw hat, colour follows.",
+    "palette": [
+      "#24192b",
+      "#fb7185",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#24192b\"/><circle cx=\"178\" cy=\"76\" r=\"51\" fill=\"#fb7185\" opacity=\"0.38\"/><circle cx=\"233\" cy=\"88\" r=\"43\" fill=\"#fde047\" opacity=\"0.38\"/><path d=\"M0 134 Q90 88 180 124 T320 108 L320 180 L0 180 Z\" fill=\"#fb7185\" opacity=\"0.55\"/><path d=\"M0 152 Q120 120 220 148 T320 135 L320 180 L0 180 Z\" fill=\"#fde047\" opacity=\"0.4\"/></svg>",
+    "preview_img": "/style-previews/urban-sketch.jpg"
+  },
+  {
+    "slug": "colored-pencil",
+    "num": "13",
+    "name": "Ilustrasi Sains Pensil Warna (Colored-Pencil Science Illustration)",
+    "short_name": "Ilustrasi Sains Pensil Warna",
+    "en": "Colored-Pencil Science Illustration",
+    "cat_id": "Lukisan & Ilustrasi",
+    "cat_en": "Painting & Illustration",
+    "desc": "Gambar edukasi detail bertekstur arsiran pensil warna yang rapi & lembut.",
+    "ref_line": "Do trees feed each other? A pencil drawing sinks below the grass, follows one grain of sugar along a fungal thread to the next tree, and pulls back over a whole wood joined underground.",
+    "palette": [
+      "#24192b",
+      "#fb7185",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#24192b\"/><circle cx=\"177\" cy=\"70\" r=\"46\" fill=\"#fb7185\" opacity=\"0.38\"/><circle cx=\"232\" cy=\"82\" r=\"38\" fill=\"#fde047\" opacity=\"0.38\"/><path d=\"M0 134 Q90 88 180 124 T320 108 L320 180 L0 180 Z\" fill=\"#fb7185\" opacity=\"0.55\"/><path d=\"M0 152 Q120 120 220 148 T320 135 L320 180 L0 180 Z\" fill=\"#fde047\" opacity=\"0.4\"/></svg>",
+    "preview_img": "/style-previews/colored-pencil.jpg"
+  },
+  {
+    "slug": "one-line",
+    "num": "14",
+    "name": "Gambar Satu Garis (One-line Drawing)",
+    "short_name": "Gambar Satu Garis",
+    "en": "One-line Drawing",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Animasi satu garis kontinu yang terus menyambung membentuk objek demi objek.",
+    "ref_line": "One unbroken line draws a whole life, then the pen passes to a child.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/one-line.jpg"
+  },
+  {
+    "slug": "whiteboard",
+    "num": "15",
+    "name": "Papan Tulis Putih (Whiteboard Explainer)",
+    "short_name": "Papan Tulis Putih",
+    "en": "Whiteboard Explainer",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Penjelasan bersih ala spidol hitam, biru & merah di atas papan tulis putih.",
+    "ref_line": "How your phone knows where you are: GPS, atomic clocks, and the 38 microseconds relativity adds every day.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/whiteboard.jpg"
+  },
+  {
+    "slug": "chalkboard",
+    "num": "16",
+    "name": "Papan Tulis Kapur (Chalkboard)",
+    "short_name": "Papan Tulis Kapur",
+    "en": "Chalkboard",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Coretan kapur putih & pastel di papan hijau/hitam kelas yang estetik.",
+    "ref_line": "Chalk writes a popular claim about two characters, wipes it, and traces 射 back three thousand years.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/chalkboard.jpg"
+  },
+  {
+    "slug": "sketchnote",
+    "num": "17",
+    "name": "Catatan Visual Sketchnote (Sketchnote)",
+    "short_name": "Catatan Visual Sketchnote",
+    "en": "Sketchnote",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Peta pikiran (mind-map) berisi ikon, panah, dan sorotan stabilo warna.",
+    "ref_line": "One bee makes 1/12 of a teaspoon of honey in her life; the pen follows one yellow drop from flower to jar until the whole page is a poster.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/sketchnote.jpg"
+  },
+  {
+    "slug": "stick-explainer",
+    "num": "18",
+    "name": "Animasi Stickman Edukasi (Stick-figure Explainer)",
+    "short_name": "Animasi Stickman Edukasi",
+    "en": "Stick-figure Explainer",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Karakter manusia garis sederhana yang ekspresif untuk cerita & penjelasan cepat.",
+    "ref_line": "A chain of hands from you to a stranger: tested with letters in 1967, explained by rings that outgrow the Earth, closed around the globe.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/stick-explainer.jpg"
+  },
+  {
+    "slug": "ipad-sketch",
+    "num": "19",
+    "name": "Sketsa Tablet Digital (Tablet Sketch Explainer)",
+    "short_name": "Sketsa Tablet Digital",
+    "en": "Tablet Sketch Explainer",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Gaya catatan tablet gelap/terang dengan kuas halus dan diagram interaktif.",
+    "ref_line": "The coffee in your cup turns into a red cherry, then walks back to the cup: ripening, drying, roasting and grinding, one colour change at a time on a single pencil page.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/ipad-sketch.jpg"
+  },
+  {
+    "slug": "marker-paper",
+    "num": "20",
+    "name": "Spidol di Atas Kertas (Marker on Paper)",
+    "short_name": "Spidol di Atas Kertas",
+    "en": "Marker on Paper",
+    "cat_id": "Sketsa & Papan",
+    "cat_en": "Sketch & Board",
+    "desc": "Garis spidol tebal berenergi di atas kertas tekstur krem dengan sorotan stabilo.",
+    "ref_line": "A felt-tip marker works out how far the horizon is from a beach, then shows that climbing a hundred times higher only lets you see ten times farther.",
+    "palette": [
+      "#10251c",
+      "#86efac",
+      "#fde047",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#10251c\"/><rect x=\"12\" y=\"12\" width=\"296\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2\" opacity=\"0.45\"/><circle cx=\"88\" cy=\"88\" r=\"32\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><path d=\"M126 88 H186 M174 78 L186 88 L174 98\" stroke=\"#fde047\" stroke-width=\"3\" fill=\"none\"/><rect x=\"196\" y=\"52\" width=\"94\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#86efac\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"74\" x2=\"276\" y2=\"74\" stroke=\"#f8fafc\" stroke-width=\"2.5\"/><line x1=\"210\" y1=\"94\" x2=\"262\" y2=\"94\" stroke=\"#fde047\" stroke-width=\"2.5\"/></svg>",
+    "preview_img": "/style-previews/marker-paper.jpg"
+  },
+  {
+    "slug": "ink-wash",
+    "num": "21",
+    "name": "Lukisan Tinta Sumi-e (Chinese Ink Wash)",
+    "short_name": "Lukisan Tinta Sumi-e",
+    "en": "Chinese Ink Wash",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Sapuan tinta hitam-abu puitis di kertas beras dengan ruang kosong menenangkan.",
+    "ref_line": "A swordsman crosses the river on the water and splits the current with a single stroke.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/ink-wash.jpg"
+  },
+  {
+    "slug": "shadow-puppet",
+    "num": "22",
+    "name": "Teater Wayang Bayangan (Shadow Puppetry)",
+    "short_name": "Teater Wayang Bayangan",
+    "en": "Shadow Puppetry",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Siluet bersendi dramatis di depan layar cahaya hangat kuning-oranye.",
+    "ref_line": "Ten suns scorch the earth until the archer Hou Yi draws his bow, told with leather puppets on a lit screen.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/shadow-puppet.jpg"
+  },
+  {
+    "slug": "ukiyoe",
+    "num": "23",
+    "name": "Cukil Kayu Ukiyo-e Jepang (Ukiyo-e)",
+    "short_name": "Cukil Kayu Ukiyo-e Jepang",
+    "en": "Ukiyo-e",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Ombak bergaya Hokusai, garis kontur tegas, dan palet krem-biru-merah klasik.",
+    "ref_line": "A traveller walks toward a distant mountain; every shot is a woodblock print, a great wave at the climax, the mountain and the whole scroll at the end.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/ukiyoe.jpg"
+  },
+  {
+    "slug": "papercut-red",
+    "num": "24",
+    "name": "Kertas Potong Merah (Red Paper-cut)",
+    "short_name": "Kertas Potong Merah",
+    "en": "Red Paper-cut",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Ornamen kertas lipat merah-emas simetris ala seni potong tradisional.",
+    "ref_line": "On New Year's Eve the beast Nian comes to town, and one girl's giant paper-cut lights up the village to scare it off.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/papercut-red.jpg"
+  },
+  {
+    "slug": "paper-lantern",
+    "num": "25",
+    "name": "Kotak Lampu Lapis Kertas (Paper-cut Lightbox)",
+    "short_name": "Kotak Lampu Lapis Kertas",
+    "en": "Paper-cut Lightbox",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Diorama berlapis kertas bercahaya hangat dari belakang penuh kedalaman.",
+    "ref_line": "An old night train makes its last run, from a snowy mountain halt through a long tunnel to the sea, its lit windows going out one by one at the end of the line.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/paper-lantern.jpg"
+  },
+  {
+    "slug": "stained-glass",
+    "num": "26",
+    "name": "Kaca Patri Gotik (Stained Glass)",
+    "short_name": "Kaca Patri Gotik",
+    "en": "Stained Glass",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Mozaik kaca warna-warni berbingkai timah hitam dengan pendaran cahaya dramatis.",
+    "ref_line": "Sunlight crosses a cathedral window from dawn to dusk, waking each pane of a knight-and-dragon tale.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/stained-glass.jpg"
+  },
+  {
+    "slug": "gilded-illumination",
+    "num": "27",
+    "name": "Manuskrip Emas Klasik (Gilded Illumination)",
+    "short_name": "Manuskrip Emas Klasik",
+    "en": "Gilded Illumination",
+    "cat_id": "Kerajinan Tradisional",
+    "cat_en": "Traditional Crafts",
+    "desc": "Ilustrasi abad pertengahan dengan bingkai ornamen rumit dan aksen daun emas.",
+    "ref_line": "In a painted world where only gold shines, the sun goes out; a girl carries the last lamp up the mountain and gives it its light back.",
+    "palette": [
+      "#2b0d14",
+      "#f59e0b",
+      "#ef4444",
+      "#fef3c7"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#2b0d14\"/><circle cx=\"160\" cy=\"78\" r=\"46\" fill=\"#f59e0b\" opacity=\"0.85\"/><path d=\"M0 134 Q80 86 160 122 T320 112 L320 180 L0 180 Z\" fill=\"#ef4444\" opacity=\"0.8\"/><polygon points=\"56,156 82,78 108,156\" fill=\"#fef3c7\" opacity=\"0.85\"/><polygon points=\"212,156 238,70 264,156\" fill=\"#2b0d14\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/gilded-illumination.jpg"
+  },
+  {
+    "slug": "risograph",
+    "num": "28",
+    "name": "Cetakan Stempel Risograph (Risograph Print)",
+    "short_name": "Cetakan Stempel Risograph",
+    "en": "Risograph Print",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Tinta dua-tiga warna cerah (oranye-biru) sedikit bergeser ala zine indie.",
+    "ref_line": "A Sunday-morning bike ride through the city — bakery, park, riverside — each stop adding an ink until three misregistered plates overprint.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/risograph.jpg"
+  },
+  {
+    "slug": "halftone-dossier",
+    "num": "29",
+    "name": "Arsip Titik Halftone (Halftone Dossier)",
+    "short_name": "Arsip Titik Halftone",
+    "en": "Halftone Dossier",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Dokumen rahasia berpola titik cetak koran tua dengan foto & cap stempel.",
+    "ref_line": "A chubby orange cat stands trial for testing gravity and 4 a.m. parkour, and walks free.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/halftone-dossier.jpg"
+  },
+  {
+    "slug": "woodcut",
+    "num": "30",
+    "name": "Cetak Cukil Kayu (Woodcut Print)",
+    "short_name": "Cetak Cukil Kayu",
+    "en": "Woodcut Print",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Garis ukiran kasar penuh kontras hitam-krem bernuansa cerita rakyat klasik.",
+    "ref_line": "A village spends a whole winter casting one bell; the first time it rings, the snow stops.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/woodcut.jpg"
+  },
+  {
+    "slug": "engraving",
+    "num": "31",
+    "name": "Ukiran Pelat Tembaga (Copperplate Engraving)",
+    "short_name": "Ukiran Pelat Tembaga",
+    "en": "Copperplate Engraving",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Arsiran garis halus rapat ala ensiklopedia abad ke-19 berlatar gading.",
+    "ref_line": "A natural-history plate engraves itself: the burin cuts the copper, the bee builds up line by line, and a watercolour wash brings it to life.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/engraving.jpg"
+  },
+  {
+    "slug": "silkscreen-poster",
+    "num": "32",
+    "name": "Poster Wisata Sablon (Silkscreen Travel Poster)",
+    "short_name": "Poster Wisata Sablon",
+    "en": "Silkscreen Travel Poster",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Bidang warna blok berani nan retro ala poster perjalanan klasik.",
+    "ref_line": "A traveller crosses the world one full-bleed screen print at a time, a ticket stub counting the distance from home, until the far side turns into the way back.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/silkscreen-poster.jpg"
+  },
+  {
+    "slug": "printed-long-take",
+    "num": "33",
+    "name": "Scratchboard Long Take",
+    "short_name": "Scratchboard Long Take",
+    "en": "Scratchboard Long Take",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Ukiran putih tajam di atas papan hitam dengan kamera mengalir tanpa putus.",
+    "ref_line": "Red-crowned cranes in a Hokkaido valley, one scratchboard take, counted back from 33 to 1,927.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/printed-long-take.jpg"
+  },
+  {
+    "slug": "pop-art",
+    "num": "34",
+    "name": "Pop Art Komik Warna (Pop Art)",
+    "short_name": "Pop Art Komik Warna",
+    "en": "Pop Art",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Warna cerah kontras ekstrem ala Andy Warhol/Lichtenstein dengan titik Ben-Day.",
+    "ref_line": "Almost every banana in the shops is one plant, copied: a wall of identical prints, an old banana eaten black by dots, and a wave of colour that turns into many bananas.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/pop-art.jpg"
+  },
+  {
+    "slug": "vintage-collage",
+    "num": "35",
+    "name": "Kolase Ukiran Retro (Vintage Engraving Collage)",
+    "short_name": "Kolase Ukiran Retro",
+    "en": "Vintage Engraving Collage",
+    "cat_id": "Cetak & Grafis",
+    "cat_en": "Print & Printmaking",
+    "desc": "Potongan ilustrasi klasik dipadu elemen modern secara jenaka & surealis.",
+    "ref_line": "A 1918 airmail sheet printed with its plane upside down: bought for $24, cut up and scattered, and number 66 is still missing.",
+    "palette": [
+      "#f3ead6",
+      "#1d4ed8",
+      "#ea580c",
+      "#111827"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#f3ead6\"/><circle cx=\"138\" cy=\"86\" r=\"46\" fill=\"#1d4ed8\" opacity=\"0.82\"/><circle cx=\"176\" cy=\"92\" r=\"46\" fill=\"#ea580c\" opacity=\"0.72\"/><rect x=\"24\" y=\"24\" width=\"68\" height=\"132\" fill=\"#111827\" opacity=\"0.14\"/><circle cx=\"268\" cy=\"136\" r=\"20\" fill=\"none\" stroke=\"#ea580c\" stroke-width=\"3\"/></svg>",
+    "preview_img": "/style-previews/vintage-collage.jpg"
+  },
+  {
+    "slug": "swiss-motion",
+    "num": "36",
+    "name": "Tipografi Swiss Modern (Swiss Motion Graphics)",
+    "short_name": "Tipografi Swiss Modern",
+    "en": "Swiss Motion Graphics",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Grid presisi, huruf sans-serif besar, dan gerak blok geometris sangat rapi.",
+    "ref_line": "A concert poster lays itself out by five Swiss design rules; the fifth is to break just one.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/swiss-motion.jpg"
+  },
+  {
+    "slug": "spy-titles",
+    "num": "37",
+    "name": "Judul Film Mata-Mata 60-an (60s Spy Title Sequence)",
+    "short_name": "Judul Film Mata-Mata 60-an",
+    "en": "60s Spy Title Sequence",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Siluet misterius, bentuk abstrak tajam & ritme musik spionase klasik.",
+    "ref_line": "Opening titles for an imaginary 1964 spy film: a chase for a stolen key until the shapes lock into the title.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/spy-titles.jpg"
+  },
+  {
+    "slug": "art-deco",
+    "num": "38",
+    "name": "Art Deco Emas & Hitam (Art Deco)",
+    "short_name": "Art Deco Emas & Hitam",
+    "en": "Art Deco",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Garis simetris mewah tahun 1920-an dengan emas berkilau di latar gelap.",
+    "ref_line": "A grand hotel, 1930: a bellboy races lifts and revolving doors to deliver one letter before midnight.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/art-deco.jpg"
+  },
+  {
+    "slug": "pictogram-motion",
+    "num": "39",
+    "name": "Gerak Ikon Piktogram (Pictogram Motion)",
+    "short_name": "Gerak Ikon Piktogram",
+    "en": "Pictogram Motion",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Simbol universal bersih yang berubah bentuk (morph) menceritakan kisah.",
+    "ref_line": "A yellow umbrella left on a bus waits out a sunny day on the lost-property shelf, then opens with 312 others when the storm comes back: objects, vehicles, weather and signs as beat-locked geometric pictograms.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/pictogram-motion.jpg"
+  },
+  {
+    "slug": "bauhaus-shapes",
+    "num": "40",
+    "name": "Geometri Bauhaus (Bauhaus Shapes)",
+    "short_name": "Geometri Bauhaus",
+    "en": "Bauhaus Shapes",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Lingkaran, segitiga & persegi warna primer yang menari dalam komposisi tegas.",
+    "ref_line": "One dot doubles every ten years: 128 after seventy, 6.02 without compounding, and the last ten years are worth all the rest.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/bauhaus-shapes.jpg"
+  },
+  {
+    "slug": "flat-space-explainer",
+    "num": "41",
+    "name": "Zoom Skala Ruang Datar (Scale Zoom Explainer)",
+    "short_name": "Zoom Skala Ruang Datar",
+    "en": "Scale Zoom Explainer",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Kamera terus zoom masuk/keluar menembus skala mikro ke makro secara mulus.",
+    "ref_line": "A little probe whose eye is a zoom lens fires a dotted sight line at each next stop and takes us from the Milky Way down to a virus.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/flat-space-explainer.jpg"
+  },
+  {
+    "slug": "text-flash-cuts",
+    "num": "42",
+    "name": "Potongan Teks Kilat (Text Flash Cuts)",
+    "short_name": "Potongan Teks Kilat",
+    "en": "Text Flash Cuts",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Tipografi raksasa berganti super cepat mengikuti hentakan ritme dan kata kunci.",
+    "ref_line": "A letter, a phone call, a wall of windows, thirteen steps: the girl who told him not to look back is always one step closer, until she turns her head.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/text-flash-cuts.jpg"
+  },
+  {
+    "slug": "silhouette-rhythm",
+    "num": "43",
+    "name": "Ritme Siluet Kontras (Silhouette Rhythm)",
+    "short_name": "Ritme Siluet Kontras",
+    "en": "Silhouette Rhythm",
+    "cat_id": "Tipografi & Desain",
+    "cat_en": "Graphic & Type",
+    "desc": "Sosok siluet gelap bergerak dinamis di atas latar warna cerah berganti-ganti.",
+    "ref_line": "A flock of flamingos moves on every beat, and one young bird is always half a beat late; the ripples the others left on the water teach it the beat.",
+    "palette": [
+      "#111827",
+      "#ef4444",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#111827\"/><rect x=\"20\" y=\"20\" width=\"90\" height=\"140\" fill=\"#ef4444\" opacity=\"0.9\"/><circle cx=\"212\" cy=\"84\" r=\"48\" fill=\"#facc15\" opacity=\"0.9\"/><polygon points=\"118,156 178,34 238,156\" fill=\"#ffffff\" opacity=\"0.22\"/><rect x=\"24\" y=\"132\" width=\"272\" height=\"12\" fill=\"#ffffff\" opacity=\"0.85\"/></svg>",
+    "preview_img": "/style-previews/silhouette-rhythm.jpg"
+  },
+  {
+    "slug": "blueprint",
+    "num": "44",
+    "name": "Blueprint Teknik Biru (Blueprint)",
+    "short_name": "Blueprint Teknik Biru",
+    "en": "Blueprint",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Denah teknik putih-kuning presisi di atas grid biru tua lengkap garis ukur.",
+    "ref_line": "An inventor's blueprint draws, explodes and assembles a cloud-catching machine, and its revision cloud starts to rain.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/blueprint.jpg"
+  },
+  {
+    "slug": "iso-infographic",
+    "num": "45",
+    "name": "Infografis Isometrik (Isometric Infographic)",
+    "short_name": "Infografis Isometrik",
+    "en": "Isometric Infographic",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Diagram sudut miring 3D rapi dengan alur panah dan data mengambang.",
+    "ref_line": "A coffee's journey from the plantation to your hands, across one isometric world.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/iso-infographic.jpg"
+  },
+  {
+    "slug": "teardown",
+    "num": "46",
+    "name": "Bongkar Produk Meledak (Exploded Teardown)",
+    "short_name": "Bongkar Produk Meledak",
+    "en": "Exploded Teardown",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Komponen mesin/gadget melayang terurai satu per satu dengan label teknis.",
+    "ref_line": "Half an open-source keyboard comes apart in one orbit, down to the chip, then closes with its real dimensions.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/teardown.jpg"
+  },
+  {
+    "slug": "hardcore-info",
+    "num": "47",
+    "name": "Penampang Irisan Teknik (Line-Art Cutaway)",
+    "short_name": "Penampang Irisan Teknik",
+    "en": "Line-Art Cutaway",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Gambar garis potongan dalam objek untuk memperlihatkan cara kerja bagian dalam.",
+    "ref_line": "A phone loses signal when held by the corner; taken apart, its metal frame turns out to be the antenna, cut into pieces your hand can bridge.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/hardcore-info.jpg"
+  },
+  {
+    "slug": "precise-mechanism",
+    "num": "48",
+    "name": "Mekanisme Roda Gigi Warna (Color-Coded Mechanism)",
+    "short_name": "Mekanisme Roda Gigi Warna",
+    "en": "Color-Coded Mechanism",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Ilustrasi cara kerja mekanik dengan kode warna berbeda di tiap sistem.",
+    "ref_line": "A watch with no battery is cut open: its three systems are dyed one by one, the train races when the escapement is pulled out, and one slowed tick lets it all out again.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/precise-mechanism.jpg"
+  },
+  {
+    "slug": "instruction-manual",
+    "num": "49",
+    "name": "Buku Manual Perakitan (Instruction Manual Art)",
+    "short_name": "Buku Manual Perakitan",
+    "en": "Instruction Manual Art",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Gaya panduan langkah demi langkah bernomor ala instruksi perakitan rapi.",
+    "ref_line": "Two first-timers build a crib from a flat-pack manual, ten steps on one 45° page; step ten was never in the manual.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/instruction-manual.jpg"
+  },
+  {
+    "slug": "pen-plotter",
+    "num": "50",
+    "name": "Gambar Mesin Pen Plotter (Pen Plotter)",
+    "short_name": "Gambar Mesin Pen Plotter",
+    "en": "Pen Plotter",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Garis tipis presisi di atas kertas putih yang digambar secara prosedural.",
+    "ref_line": "At night under a desk lamp, a pen plotter draws Mount Qomolangma from real elevation data with four pens, and writes its height last.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/pen-plotter.jpg"
+  },
+  {
+    "slug": "assembly-line-diagram",
+    "num": "51",
+    "name": "Diagram Jalur Perakitan (Assembly-Line Diagram)",
+    "short_name": "Diagram Jalur Perakitan",
+    "en": "Assembly-Line Diagram",
+    "cat_id": "Diagram Teknik",
+    "cat_en": "Line Diagrams",
+    "desc": "Alur proses berurutan di atas ban berjalan lengkap dengan status tiap tahap.",
+    "ref_line": "A body cut open as a factory that runs backwards: a 12:30 sandwich is taken apart station by station, and six hours later it runs for the bus.",
+    "palette": [
+      "#09245e",
+      "#60a5fa",
+      "#fde047",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#09245e\"/><path d=\"M0 36 H320 M0 72 H320 M0 108 H320 M0 144 H320 M64 0 V180 M128 0 V180 M192 0 V180 M256 0 V180\" stroke=\"#60a5fa\" stroke-width=\"1\" opacity=\"0.25\"/><rect x=\"64\" y=\"38\" width=\"192\" height=\"94\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><circle cx=\"160\" cy=\"85\" r=\"28\" fill=\"none\" stroke=\"#fde047\" stroke-width=\"2.5\"/><path d=\"M64 148 H256\" stroke=\"#fde047\" stroke-width=\"2\"/></svg>",
+    "preview_img": "/style-previews/assembly-line-diagram.jpg"
+  },
+  {
+    "slug": "rubber-hose",
+    "num": "52",
+    "name": "Kartun Klasik 1930-an (1930s Rubber Hose Cartoon)",
+    "short_name": "Kartun Klasik 1930-an",
+    "en": "1930s Rubber Hose Cartoon",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Karakter retro hitam-putih-sephia dengan tangan lentur seperti selang karet.",
+    "ref_line": "A coffee cup chases a runaway sugar cube around the kitchen, 1930s-cartoon style.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/rubber-hose.jpg"
+  },
+  {
+    "slug": "cel-anime-80s",
+    "num": "53",
+    "name": "Anime Seluloid 80-an (80s Cel Anime)",
+    "short_name": "Anime Seluloid 80-an",
+    "en": "80s Cel Anime",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Nuansa anime retro kota malam 1987 dengan kilau neon lembut & garis tipis.",
+    "ref_line": "A courier girl rides through a rain-soaked neon city to deliver a tape before the dawn launch.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/cel-anime-80s.jpg"
+  },
+  {
+    "slug": "scifi-toon",
+    "num": "54",
+    "name": "Kartun Sitkom Sci-Fi (Sci-Fi Sitcom Toon)",
+    "short_name": "Kartun Sitkom Sci-Fi",
+    "en": "Sci-Fi Sitcom Toon",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Gaya kartun komedi luar angkasa warna jenuh dan garis kontur ekspresif.",
+    "ref_line": "A jaded genius opens a portal just to buy coffee and tumbles through ever-stranger universes.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/scifi-toon.jpg"
+  },
+  {
+    "slug": "midcentury-toon",
+    "num": "55",
+    "name": "Kartun Datar 1950-an (Mid-century Cartoon)",
+    "short_name": "Kartun Datar 1950-an",
+    "en": "Mid-century Cartoon",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Bentuk karakter retro modern abad pertengahan tanpa garis tepi yang ceria.",
+    "ref_line": "A robot vacuum set up in three steps, told like a 1950s classroom film.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/midcentury-toon.jpg"
+  },
+  {
+    "slug": "comic-history",
+    "num": "56",
+    "name": "Kartun Komik Sejarah (Comic History Cartoon)",
+    "short_name": "Kartun Komik Sejarah",
+    "en": "Comic History Cartoon",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Ilustrasi komik jenaka berlatar sejarah yang penuh ekspresi lucu.",
+    "ref_line": "Alsace-Lorraine changed hands four times between 1871 and 1945: each time someone tore off the paper and pasted a new piece, and the woman living on it never moved.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/comic-history.jpg"
+  },
+  {
+    "slug": "manga-panels",
+    "num": "57",
+    "name": "Panel Manga Hitam-Putih (Manga Panels)",
+    "short_name": "Panel Manga Hitam-Putih",
+    "en": "Manga Panels",
+    "cat_id": "Kartun & Anime",
+    "cat_en": "Cartoons",
+    "desc": "Bingkai komik Jepang dinamis lengkap garis kecepatan (speed lines) & screentone.",
+    "ref_line": "A street photographer chases a running light to the moment the pigeons rise; her pocket camera splits that second into thirty panels.",
+    "palette": [
+      "#1e1035",
+      "#f43f5e",
+      "#facc15",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#1e1035\"/><rect x=\"16\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#f43f5e\" opacity=\"0.3\" stroke=\"#f43f5e\" stroke-width=\"3\"/><rect x=\"168\" y=\"16\" width=\"136\" height=\"148\" rx=\"14\" fill=\"#facc15\" opacity=\"0.24\" stroke=\"#facc15\" stroke-width=\"3\"/><circle cx=\"84\" cy=\"84\" r=\"28\" fill=\"#facc15\"/><circle cx=\"236\" cy=\"84\" r=\"28\" fill=\"#f43f5e\"/></svg>",
+    "preview_img": "/style-previews/manga-panels.jpg"
+  },
+  {
+    "slug": "pixel-rpg",
+    "num": "58",
+    "name": "Game RPG Piksel 16-Bit (16-bit Pixel RPG)",
+    "short_name": "Game RPG Piksel 16-Bit",
+    "en": "16-bit Pixel RPG",
+    "cat_id": "Game Retro",
+    "cat_en": "Games",
+    "desc": "Kotak dialog RPG, peta ubin klasik, dan sprite karakter retro 16-bit.",
+    "ref_line": "At the final boss door a hero saves the game, and the save screen replays the whole journey.",
+    "palette": [
+      "#160826",
+      "#22c55e",
+      "#facc15",
+      "#38bdf8"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#160826\"/><rect x=\"20\" y=\"18\" width=\"96\" height=\"14\" fill=\"#22c55e\" stroke=\"#38bdf8\" stroke-width=\"2\"/><rect x=\"0\" y=\"138\" width=\"320\" height=\"42\" fill=\"#22c55e\" opacity=\"0.35\"/><rect x=\"74\" y=\"94\" width=\"26\" height=\"26\" fill=\"#facc15\"/><rect x=\"74\" y=\"120\" width=\"26\" height=\"18\" fill=\"#38bdf8\"/><rect x=\"210\" y=\"74\" width=\"22\" height=\"22\" fill=\"#facc15\"/><rect x=\"242\" y=\"74\" width=\"22\" height=\"22\" fill=\"#22c55e\"/></svg>",
+    "preview_img": "/style-previews/pixel-rpg.jpg"
+  },
+  {
+    "slug": "hd-2d",
+    "num": "59",
+    "name": "Piksel 2.5D (HD-2D) (2.5D Pixel Art)",
+    "short_name": "Piksel 2.5D (HD-2D)",
+    "en": "2.5D Pixel Art",
+    "cat_id": "Game Retro",
+    "cat_en": "Games",
+    "desc": "Sprite piksel berpadu pencahayaan volumetrik modern & kedalaman blur sinematik.",
+    "ref_line": "The lighthouse goes dark; a girl carries the last flame through a night forest and up the storm cliffs.",
+    "palette": [
+      "#160826",
+      "#22c55e",
+      "#facc15",
+      "#38bdf8"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#160826\"/><rect x=\"20\" y=\"18\" width=\"96\" height=\"14\" fill=\"#22c55e\" stroke=\"#38bdf8\" stroke-width=\"2\"/><rect x=\"0\" y=\"138\" width=\"320\" height=\"42\" fill=\"#22c55e\" opacity=\"0.35\"/><rect x=\"74\" y=\"94\" width=\"26\" height=\"26\" fill=\"#facc15\"/><rect x=\"74\" y=\"120\" width=\"26\" height=\"18\" fill=\"#38bdf8\"/><rect x=\"210\" y=\"74\" width=\"22\" height=\"22\" fill=\"#facc15\"/><rect x=\"242\" y=\"74\" width=\"22\" height=\"22\" fill=\"#22c55e\"/></svg>",
+    "preview_img": "/style-previews/hd-2d.jpg"
+  },
+  {
+    "slug": "microgame",
+    "num": "60",
+    "name": "Kumpulan Mini-Game Cepat (Microgame Frenzy)",
+    "short_name": "Kumpulan Mini-Game Cepat",
+    "en": "Microgame Frenzy",
+    "cat_id": "Game Retro",
+    "cat_en": "Games",
+    "desc": "Tantangan game 5 detik berganti cepat dengan bilah waktu ala WarioWare.",
+    "ref_line": "A clumsy cadet survives a five-second boot camp, faster and faster, until the boss: landing home.",
+    "palette": [
+      "#160826",
+      "#22c55e",
+      "#facc15",
+      "#38bdf8"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#160826\"/><rect x=\"20\" y=\"18\" width=\"96\" height=\"14\" fill=\"#22c55e\" stroke=\"#38bdf8\" stroke-width=\"2\"/><rect x=\"0\" y=\"138\" width=\"320\" height=\"42\" fill=\"#22c55e\" opacity=\"0.35\"/><rect x=\"74\" y=\"94\" width=\"26\" height=\"26\" fill=\"#facc15\"/><rect x=\"74\" y=\"120\" width=\"26\" height=\"18\" fill=\"#38bdf8\"/><rect x=\"210\" y=\"74\" width=\"22\" height=\"22\" fill=\"#facc15\"/><rect x=\"242\" y=\"74\" width=\"22\" height=\"22\" fill=\"#22c55e\"/></svg>",
+    "preview_img": "/style-previews/microgame.jpg"
+  },
+  {
+    "slug": "game-show",
+    "num": "61",
+    "name": "Kuis Game Show Ritmis (Rhythm Game Show)",
+    "short_name": "Kuis Game Show Ritmis",
+    "en": "Rhythm Game Show",
+    "cat_id": "Game Retro",
+    "cat_en": "Games",
+    "desc": "Panel skor warna mencolok, timer cepat, dan animasi hadiah bergaya acara TV.",
+    "ref_line": "The history of AI as a rhythm game: models take the stage on the beat, and a report card closes the show.",
+    "palette": [
+      "#160826",
+      "#22c55e",
+      "#facc15",
+      "#38bdf8"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#160826\"/><rect x=\"20\" y=\"18\" width=\"96\" height=\"14\" fill=\"#22c55e\" stroke=\"#38bdf8\" stroke-width=\"2\"/><rect x=\"0\" y=\"138\" width=\"320\" height=\"42\" fill=\"#22c55e\" opacity=\"0.35\"/><rect x=\"74\" y=\"94\" width=\"26\" height=\"26\" fill=\"#facc15\"/><rect x=\"74\" y=\"120\" width=\"26\" height=\"18\" fill=\"#38bdf8\"/><rect x=\"210\" y=\"74\" width=\"22\" height=\"22\" fill=\"#facc15\"/><rect x=\"242\" y=\"74\" width=\"22\" height=\"22\" fill=\"#22c55e\"/></svg>",
+    "preview_img": "/style-previews/game-show.jpg"
+  },
+  {
+    "slug": "ascii-crt",
+    "num": "62",
+    "name": "Terminal ASCII CRT (CRT ASCII Terminal)",
+    "short_name": "Terminal ASCII CRT",
+    "en": "CRT ASCII Terminal",
+    "cat_id": "Film & Pita",
+    "cat_en": "Film & Tape",
+    "desc": "Layar monitor tabung hijau/oranye penuh karakter teks ASCII & garis scanline.",
+    "ref_line": "A moon-base AI wakes after forty years to a signal from Earth, and replies by drawing “home” in characters.",
+    "palette": [
+      "#12100e",
+      "#d6c29f",
+      "#f59e0b",
+      "#f3ead6"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#12100e\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" fill=\"none\" stroke=\"#d6c29f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"90\" r=\"44\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"0\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"34\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/ascii-crt.jpg"
+  },
+  {
+    "slug": "silent-film",
+    "num": "63",
+    "name": "Film Bisu Tahun 1920-an (1920s Silent Film)",
+    "short_name": "Film Bisu Tahun 1920-an",
+    "en": "1920s Silent Film",
+    "cat_id": "Film & Pita",
+    "cat_en": "Film & Tape",
+    "desc": "Kartu dialog klasik berbingkai ornamen di antara adegan sepia bergores film.",
+    "ref_line": "A baker's boy chases a runaway loaf downhill, then breaks it in half for a hungry girl.",
+    "palette": [
+      "#12100e",
+      "#d6c29f",
+      "#f59e0b",
+      "#f3ead6"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#12100e\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" fill=\"none\" stroke=\"#d6c29f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"90\" r=\"44\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"0\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"34\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/silent-film.jpg"
+  },
+  {
+    "slug": "backrooms",
+    "num": "64",
+    "name": "Rekaman Kamera Liminal (Liminal Found Footage)",
+    "short_name": "Rekaman Kamera Liminal",
+    "en": "Liminal Found Footage",
+    "cat_id": "Film & Pita",
+    "cat_en": "Film & Tape",
+    "desc": "Estetika rekaman VHS lorong kosong misterius lengkap timestamp & noise tipis.",
+    "ref_line": "A new night-shift hire films their first night in an endless yellow office, following the rules on the wall.",
+    "palette": [
+      "#12100e",
+      "#d6c29f",
+      "#f59e0b",
+      "#f3ead6"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#12100e\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" fill=\"none\" stroke=\"#d6c29f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"90\" r=\"44\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"0\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"34\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/backrooms.jpg"
+  },
+  {
+    "slug": "scratch-film",
+    "num": "65",
+    "name": "Animasi Goresan Seluloid (Scratch Film)",
+    "short_name": "Animasi Goresan Seluloid",
+    "en": "Scratch Film",
+    "cat_id": "Film & Pita",
+    "cat_en": "Film & Tape",
+    "desc": "Goresan & kilatan warna langsung di atas pita film gelap penuh energi liar.",
+    "ref_line": "A finger-long lanternfish climbs half a kilometre in the dark, hides its shadow with its own lights, and turns out to be one of countless animals rising every night.",
+    "palette": [
+      "#12100e",
+      "#d6c29f",
+      "#f59e0b",
+      "#f3ead6"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#12100e\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" fill=\"none\" stroke=\"#d6c29f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"90\" r=\"44\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"0\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"34\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/scratch-film.jpg"
+  },
+  {
+    "slug": "double-exposure",
+    "num": "66",
+    "name": "Eksposur Ganda Sinematik (Double Exposure)",
+    "short_name": "Eksposur Ganda Sinematik",
+    "en": "Double Exposure",
+    "cat_id": "Film & Pita",
+    "cat_en": "Film & Tape",
+    "desc": "Siluet manusia atau objek menyatu transparan dengan lanskap alam di dalamnya.",
+    "ref_line": "From the mountains to the sea as night falls: a stag, a wolf, an eagle, a salmon and a whale, each carrying its own place inside its silhouette, until the whale's harbour lands on the real shore.",
+    "palette": [
+      "#12100e",
+      "#d6c29f",
+      "#f59e0b",
+      "#f3ead6"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#12100e\"/><rect x=\"14\" y=\"14\" width=\"292\" height=\"152\" fill=\"none\" stroke=\"#d6c29f\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"90\" r=\"44\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line x1=\"0\" y1=\"60\" x2=\"320\" y2=\"60\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><line x1=\"0\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#f3ead6\" stroke-width=\"1\" opacity=\"0.2\"/><circle cx=\"34\" cy=\"34\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/double-exposure.jpg"
+  },
+  {
+    "slug": "dark-keynote",
+    "num": "67",
+    "name": "Presentasi Keynote Gelap (Dark Tech Keynote)",
+    "short_name": "Presentasi Keynote Gelap",
+    "en": "Dark Tech Keynote",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "Panggung gelap elegan dengan tipografi tajam, sorotan cahaya & kartu mengkilap.",
+    "ref_line": "Launch film for Tidy, a fictional app: one buried cursor snaps hundreds of windows back into place.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/dark-keynote.jpg"
+  },
+  {
+    "slug": "living-screencast",
+    "num": "68",
+    "name": "Rekam Layar Karakter Hidup (Mascot Screencast)",
+    "short_name": "Rekam Layar Karakter Hidup",
+    "en": "Mascot Screencast",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "Tampilan layar aplikasi ditemani maskot kecil yang berinteraksi langsung.",
+    "ref_line": "Clawd hops out of the terminal into the Claude app and acts out plan mode and self-checks in one take.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/living-screencast.jpg"
+  },
+  {
+    "slug": "hologram-hud",
+    "num": "69",
+    "name": "Antarmuka Hologram Sci-Fi (Sci-fi Hologram HUD)",
+    "short_name": "Antarmuka Hologram Sci-Fi",
+    "en": "Sci-fi Hologram HUD",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "HUD futuristik transparan biru-cyan dengan radar, grafik & pemindai 3D.",
+    "ref_line": "An e-bike is scanned into a hologram; target boxes lock onto the battery, motor and brakes.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/hologram-hud.jpg"
+  },
+  {
+    "slug": "desktop-flythrough",
+    "num": "70",
+    "name": "Terbang Lintas Kartu Aplikasi (Tabletop App Flythrough)",
+    "short_name": "Terbang Lintas Kartu Aplikasi",
+    "en": "Tabletop App Flythrough",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "Kamera melayang 3D melewati jendela aplikasi & notifikasi di ruang kerja.",
+    "ref_line": "A cat photo hops across app cards on a sunlit desk, from one phone to a friend's.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/desktop-flythrough.jpg"
+  },
+  {
+    "slug": "spreadsheet",
+    "num": "71",
+    "name": "Animasi Tabel Spreadsheet (Spreadsheet Film)",
+    "short_name": "Animasi Tabel Spreadsheet",
+    "en": "Spreadsheet Film",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "Sel-sel spreadsheet hidup yang menyorot angka, rumus, dan grafik otomatis.",
+    "ref_line": "The total says treatment B; unhide the stone-size columns and A wins every group. Simpson's paradox told in one sheet, 1 cell = 1 patient.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/spreadsheet.jpg"
+  },
+  {
+    "slug": "one-bit-dither",
+    "num": "72",
+    "name": "Titik Dither 1-Bit Retro (1-bit Dither)",
+    "short_name": "Titik Dither 1-Bit Retro",
+    "en": "1-bit Dither",
+    "cat_id": "Layar & UI",
+    "cat_en": "Screens & Interfaces",
+    "desc": "Tampilan komputer klasik dua warna murni dengan pola bayangan titik piksel.",
+    "ref_line": "February 1966: the first close-up of the Moon arrives at an English radio telescope as a newspaper fax, printed one line at a time in two inks, a day early and stretched too tall.",
+    "palette": [
+      "#070b18",
+      "#22d3ee",
+      "#a855f7",
+      "#f8fafc"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#070b18\"/><rect x=\"24\" y=\"22\" width=\"272\" height=\"136\" rx=\"14\" fill=\"#22d3ee\" opacity=\"0.12\" stroke=\"#22d3ee\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"90\" r=\"34\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"90\" r=\"18\" fill=\"none\" stroke=\"#a855f7\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><rect x=\"156\" y=\"48\" width=\"116\" height=\"16\" rx=\"6\" fill=\"#a855f7\" opacity=\"0.7\"/><rect x=\"156\" y=\"76\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#f8fafc\" opacity=\"0.4\"/><rect x=\"156\" y=\"96\" width=\"106\" height=\"10\" rx=\"5\" fill=\"#22d3ee\" opacity=\"0.6\"/></svg>",
+    "preview_img": "/style-previews/one-bit-dither.jpg"
+  },
+  {
+    "slug": "circuit-board",
+    "num": "73",
+    "name": "Jalur Papan Sirkuit PCB (Circuit Board)",
+    "short_name": "Jalur Papan Sirkuit PCB",
+    "en": "Circuit Board",
+    "cat_id": "Cahaya & Garis",
+    "cat_en": "Light & Lines",
+    "desc": "Pulsa cahaya mengalir cepat menyusuri jalur tembaga & chip mikroprosesor.",
+    "ref_line": "Rivers become copper traces as current runs 2,080 km from a dam to a phone charger.",
+    "palette": [
+      "#040f0c",
+      "#34d399",
+      "#38bdf8",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#040f0c\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\" opacity=\"0.28\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"96\" r=\"6\" fill=\"#38bdf8\"/><circle cx=\"215\" cy=\"78\" r=\"6\" fill=\"#34d399\"/></svg>",
+    "preview_img": "/style-previews/circuit-board.jpg"
+  },
+  {
+    "slug": "firefly-pointillism",
+    "num": "74",
+    "name": "Titik Cahaya Kunang-Kunang (Firefly Pointillism)",
+    "short_name": "Titik Cahaya Kunang-Kunang",
+    "en": "Firefly Pointillism",
+    "cat_id": "Cahaya & Garis",
+    "cat_en": "Light & Lines",
+    "desc": "Ribuan titik cahaya bercahaya lembut berkumpul membentuk wujud indah di gelap malam.",
+    "ref_line": "A firefly's blink is a question: a girl gets her answer as a deer, loses every light in a storm, and asks the whole dark with the last one.",
+    "palette": [
+      "#040f0c",
+      "#34d399",
+      "#38bdf8",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#040f0c\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\" opacity=\"0.28\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"96\" r=\"6\" fill=\"#38bdf8\"/><circle cx=\"215\" cy=\"78\" r=\"6\" fill=\"#34d399\"/></svg>",
+    "preview_img": "/style-previews/firefly-pointillism.jpg"
+  },
+  {
+    "slug": "flow-field",
+    "num": "75",
+    "name": "Garis Arus Angin Flow-Field (Flow-field Wind Lines)",
+    "short_name": "Garis Arus Angin Flow-Field",
+    "en": "Flow-field Wind Lines",
+    "cat_id": "Cahaya & Garis",
+    "cat_en": "Light & Lines",
+    "desc": "Ribuan garis partikel mengalir mulus mengikuti medan vektor layaknya peta angin.",
+    "ref_line": "Thousands of ink wind lines, computed from the best track, draw Super Typhoon Yagi: the eye opening over the South China Sea, the landfall on Hainan, the spiral coming apart in Vietnam, and a whole week folded into one last line.",
+    "palette": [
+      "#040f0c",
+      "#34d399",
+      "#38bdf8",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#040f0c\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\" opacity=\"0.28\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"96\" r=\"6\" fill=\"#38bdf8\"/><circle cx=\"215\" cy=\"78\" r=\"6\" fill=\"#34d399\"/></svg>",
+    "preview_img": "/style-previews/flow-field.jpg"
+  },
+  {
+    "slug": "oscilloscope-math",
+    "num": "76",
+    "name": "Osiloskop Gelombang Matematika (Oscilloscope Math)",
+    "short_name": "Osiloskop Gelombang Matematika",
+    "en": "Oscilloscope Math",
+    "cat_id": "Cahaya & Garis",
+    "cat_en": "Light & Lines",
+    "desc": "Sinar fosfor hijau menyala menggambar kurva Fourier & gelombang harmonik.",
+    "ref_line": "How do you roll a square out of circles? Spinning circles stack into a square wave, until a dive into one corner finds the 9% spike that never goes away.",
+    "palette": [
+      "#040f0c",
+      "#34d399",
+      "#38bdf8",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#040f0c\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\" opacity=\"0.28\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"96\" r=\"6\" fill=\"#38bdf8\"/><circle cx=\"215\" cy=\"78\" r=\"6\" fill=\"#34d399\"/></svg>",
+    "preview_img": "/style-previews/oscilloscope-math.jpg"
+  },
+  {
+    "slug": "neon-tubes",
+    "num": "77",
+    "name": "Tabung Lampu Neon (Neon Tubes)",
+    "short_name": "Tabung Lampu Neon",
+    "en": "Neon Tubes",
+    "cat_id": "Cahaya & Garis",
+    "cat_en": "Light & Lines",
+    "desc": "Garis lampu neon kaca menyala terang di dinding gelap dengan pantulan warna.",
+    "ref_line": "A neon cat goes out for the goldfish on the sign at the end of the street, cracks its bowl, and runs the fading fish home through the rain to the goblet on its own sign.",
+    "palette": [
+      "#040f0c",
+      "#34d399",
+      "#38bdf8",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#040f0c\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\" opacity=\"0.28\"/><path d=\"M16 112 Q65 26 115 96 T215 78 T304 92\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2.4\"/><circle cx=\"115\" cy=\"96\" r=\"6\" fill=\"#38bdf8\"/><circle cx=\"215\" cy=\"78\" r=\"6\" fill=\"#34d399\"/></svg>",
+    "preview_img": "/style-previews/neon-tubes.jpg"
+  },
+  {
+    "slug": "brick-toy",
+    "num": "78",
+    "name": "Dunia Mainan Balok Susun (Brick Toy)",
+    "short_name": "Dunia Mainan Balok Susun",
+    "en": "Brick Toy",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Objek & kota tersusun dari balok plastik warna-warni bergaya stop-motion.",
+    "ref_line": "A brick astronaut builds a rocket from spare parts and flies to a brick moon.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/brick-toy.jpg"
+  },
+  {
+    "slug": "paper-popup",
+    "num": "79",
+    "name": "Buku Pop-Up 3D Kertas (Paper Pop-up Book)",
+    "short_name": "Buku Pop-Up 3D Kertas",
+    "en": "Paper Pop-up Book",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Halaman buku terbuka dan bangunan kertas terlipat berdiri secara 3D.",
+    "ref_line": "A pop-up book opens on a desk; a sprite named Pip adventures through paper worlds and jumps out into ours.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/paper-popup.jpg"
+  },
+  {
+    "slug": "tilt-shift",
+    "num": "80",
+    "name": "Miniatur Tilt-Shift Kota (Tilt-Shift Miniature)",
+    "short_name": "Miniatur Tilt-Shift Kota",
+    "en": "Tilt-Shift Miniature",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Pemandangan sudut tinggi dengan efek fokus sempit seolah dunia mainan mungil.",
+    "ref_line": "Morning rush hour in a town that looks like a model: traffic, trains and tiny people.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/tilt-shift.jpg"
+  },
+  {
+    "slug": "lowpoly-island",
+    "num": "81",
+    "name": "Pulau Isometrik Low-Poly (Low-poly Isometric Island)",
+    "short_name": "Pulau Isometrik Low-Poly",
+    "en": "Low-poly Isometric Island",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Pulau & alam geometris bersegi-segi tajam warna cerah yang mengapung.",
+    "ref_line": "An island and its village grow tile by tile from an empty sea, each tile a note, into a starry night.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/lowpoly-island.jpg"
+  },
+  {
+    "slug": "glass-product",
+    "num": "82",
+    "name": "Render Produk Kaca Elegan (Glass Product Render)",
+    "short_name": "Render Produk Kaca Elegan",
+    "en": "Glass Product Render",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Bentuk kaca transparan berkilau dengan pembiasan cahaya lembut & latar studio.",
+    "ref_line": "Unboxing and close-ups of Aura, fictional glass earbuds, in strip-light sweeps and caustics.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/glass-product.jpg"
+  },
+  {
+    "slug": "memphis-diorama",
+    "num": "83",
+    "name": "Diorama Warna Memphis (Memphis Diorama)",
+    "short_name": "Diorama Warna Memphis",
+    "en": "Memphis Diorama",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Panggung miniatur penuh pola polkadot, zig-zag & bentuk pastel playful.",
+    "ref_line": "One river bend, four seasons, one take; each turns when the big tree squats and springs back.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/memphis-diorama.jpg"
+  },
+  {
+    "slug": "isometric-picture-book",
+    "num": "84",
+    "name": "Buku Cerita Isometrik Ramai (Isometric People Scene)",
+    "short_name": "Buku Cerita Isometrik Ramai",
+    "en": "Isometric People Scene",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Adegan sudut miring penuh detail puluhan aktivitas kecil yang hidup.",
+    "ref_line": "Travellers board an isometric plane, and the order shows why one way is nearly twice as fast.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/isometric-picture-book.jpg"
+  },
+  {
+    "slug": "crayon-world",
+    "num": "85",
+    "name": "Dunia 3D Krayon Anak (Crayon World 3D)",
+    "short_name": "Dunia 3D Krayon Anak",
+    "en": "Crayon World 3D",
+    "cat_id": "3D & Miniatur",
+    "cat_en": "3D & Miniature",
+    "desc": "Bentuk 3D sederhana bertekstur krayon lembut dengan pencahayaan hangat.",
+    "ref_line": "A first-person flight over a crayon village to one flower in an old man's garden; then his eyes, and what he says.",
+    "palette": [
+      "#17112b",
+      "#fb7185",
+      "#38bdf8",
+      "#fef08a"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#17112b\"/><polygon points=\"160,28 218,58 160,88 102,58\" fill=\"#fef08a\"/><polygon points=\"102,58 160,88 160,148 102,118\" fill=\"#fb7185\"/><polygon points=\"218,58 160,88 160,148 218,118\" fill=\"#38bdf8\"/><polygon points=\"74,92 104,108 74,124 44,108\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/crayon-world.jpg"
+  },
+  {
+    "slug": "satellite-briefing",
+    "num": "86",
+    "name": "Taklimat Citra Satelit (Satellite Briefing)",
+    "short_name": "Taklimat Citra Satelit",
+    "en": "Satellite Briefing",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Tampilan peta satelit dari angkasa dengan pin koordinat, zoom & garis batas.",
+    "ref_line": "A satellite follows the map to the Aral Sea and finds a desert; only the part someone dammed came back.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/satellite-briefing.jpg"
+  },
+  {
+    "slug": "briefing-board",
+    "num": "87",
+    "name": "Papan Taklimat Operasi (Engineering Briefing Board)",
+    "short_name": "Papan Taklimat Operasi",
+    "en": "Engineering Briefing Board",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Papan analisis taktis lengkap foto intelijen, peta & kartu ringkasan.",
+    "ref_line": "Four bridge types are tested on one briefing wall, and the ship that must pass under picks the winner.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/briefing-board.jpg"
+  },
+  {
+    "slug": "lidar-survey",
+    "num": "88",
+    "name": "Pemetaan Titik LiDAR (LiDAR Survey)",
+    "short_name": "Pemetaan Titik LiDAR",
+    "en": "LiDAR Survey",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Awan titik 3D (point cloud) warna ketinggian memindai lanskap tersembunyi.",
+    "ref_line": "A laser survey strips the canopy off a Connecticut forest and finds 3.4 km of old farm walls.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/lidar-survey.jpg"
+  },
+  {
+    "slug": "microscope",
+    "num": "89",
+    "name": "Lensa Mikroskop Lab (Under the Microscope)",
+    "short_name": "Lensa Mikroskop Lab",
+    "en": "Under the Microscope",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Tampilan bulat lensa mikroskop dengan skala mikrometer & sel bergerak.",
+    "ref_line": "One continuous move from a liver slide to a single nucleus; two circles, counted pixel by pixel, differ 2.4 times in blue.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/microscope.jpg"
+  },
+  {
+    "slug": "archive-lighttable",
+    "num": "90",
+    "name": "Meja Lampu Arsip Foto (Archive Light Table)",
+    "short_name": "Meja Lampu Arsip Foto",
+    "en": "Archive Light Table",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Kumpulan klise film & foto lama tertata di atas meja cahaya putih hangat.",
+    "ref_line": "The telegram said 57 seconds; under a loupe, the Wrights' glass negatives and the archive say 59.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/archive-lighttable.jpg"
+  },
+  {
+    "slug": "security-xray",
+    "num": "91",
+    "name": "Pemindai X-Ray Bandara (Security X-ray)",
+    "short_name": "Pemindai X-Ray Bandara",
+    "en": "Security X-ray",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Siluet tembus pandang warna oranye-biru-hijau ala mesin pemindai bagasi.",
+    "ref_line": "One night at an airport screening console: a power bank, a bottle of water, and six live crabs that move in the CT.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/security-xray.jpg"
+  },
+  {
+    "slug": "dark-documentary",
+    "num": "92",
+    "name": "Dokumenter Radar Gelap (Radar Sweep Documentary)",
+    "short_name": "Dokumenter Radar Gelap",
+    "en": "Radar Sweep Documentary",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Sapuan garis radar berputar, jejak titik sonar & grafis intelijen gelap.",
+    "ref_line": "A storm at Parkes, 21 July 1969: a 64-metre dish tipped to its limit holds on and catches the moonwalk for the world.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/dark-documentary.jpg"
+  },
+  {
+    "slug": "thermal-camera",
+    "num": "93",
+    "name": "Kamera Sensor Panas Termal (Thermal Camera)",
+    "short_name": "Kamera Sensor Panas Termal",
+    "en": "Thermal Camera",
+    "cat_id": "Instrumen & Bukti",
+    "cat_en": "Instruments & Evidence",
+    "desc": "Gradasi suhu ungu-merah-kuning menyala lengkap angka derajat & bidikan.",
+    "ref_line": "A thermal camera circles an old apartment block on a snowy night: a leaking window, pipes inside the walls, a cat asleep on a warm bonnet, and the same block a year after its retrofit.",
+    "palette": [
+      "#081421",
+      "#38bdf8",
+      "#ef4444",
+      "#e2e8f0"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#081421\"/><circle cx=\"160\" cy=\"90\" r=\"56\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2\" opacity=\"0.6\"/><circle cx=\"160\" cy=\"90\" r=\"32\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"160\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><line x1=\"60\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"#38bdf8\" stroke-width=\"1\" opacity=\"0.45\"/><circle cx=\"192\" cy=\"74\" r=\"6\" fill=\"#ef4444\"/></svg>",
+    "preview_img": "/style-previews/thermal-camera.jpg"
+  },
+  {
+    "slug": "dataviz",
+    "num": "94",
+    "name": "Visualisasi Cerita Data (Data Storytelling)",
+    "short_name": "Visualisasi Cerita Data",
+    "en": "Data Storytelling",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Grafik batang, garis & gelembung animasi yang menceritakan perubahan angka.",
+    "ref_line": "A hundred years of summer temperatures, where the chart itself tells the story.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/dataviz.jpg"
+  },
+  {
+    "slug": "white-model",
+    "num": "95",
+    "name": "Proyeksi Peta Model Putih (Projection-Mapped Model)",
+    "short_name": "Proyeksi Peta Model Putih",
+    "en": "Projection-Mapped Model",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Bangunan maket putih polos yang disorot proyeksi cahaya berwarna dinamis.",
+    "ref_line": "A projector paints Rotterdam's white model layer by layer, from the 1940 gap to today's towers.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/white-model.jpg"
+  },
+  {
+    "slug": "data-physical",
+    "num": "96",
+    "name": "Visualisasi Data Bentuk Nyata (Data Physicalization)",
+    "short_name": "Visualisasi Data Bentuk Nyata",
+    "en": "Data Physicalization",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Angka statistik diubah menjadi tumpukan objek fisik nyata di dunia.",
+    "ref_line": "Twelve years of wind and solar stacked as real plates, spiralling round a walnut dial until solar overtakes.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/data-physical.jpg"
+  },
+  {
+    "slug": "transit-map",
+    "num": "97",
+    "name": "Peta Jalur Kereta Metro (Transit Map)",
+    "short_name": "Peta Jalur Kereta Metro",
+    "en": "Transit Map",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Garis rute berwarna-warni dengan titik stasiun yang menyala berurutan.",
+    "ref_line": "A printed metro map grows from one 6 km line in 1993 to 21 lines and 906 km.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/transit-map.jpg"
+  },
+  {
+    "slug": "map-explainer",
+    "num": "98",
+    "name": "Peta Penjelas Geografi 3D (3D Map Explainer)",
+    "short_name": "Peta Penjelas Geografi 3D",
+    "en": "3D Map Explainer",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Peta relief 3D dengan jalur kapal/pesawat melengkung & sorotan wilayah.",
+    "ref_line": "From the globe down into the strait a fifth of the world's oil squeezes through: two lanes, a cut through the sea floor, and pipelines that can carry only a fraction of it around.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/map-explainer.jpg"
+  },
+  {
+    "slug": "pip-simulation",
+    "num": "99",
+    "name": "Simulasi Eksperimen Karakter (Blob Simulation)",
+    "short_name": "Simulasi Eksperimen Karakter",
+    "en": "Blob Simulation",
+    "cat_id": "Data & Peta",
+    "cat_en": "Data & Maps",
+    "desc": "Puluhan karakter bulat kecil diuji dalam arena simulasi untuk melihat hasilnya.",
+    "ref_line": "160 flocked Pips race for beans: the fast ones eat first and run dry first, and after 20 generations the board turns blue.",
+    "palette": [
+      "#0d1829",
+      "#f59e0b",
+      "#38bdf8",
+      "#ffffff"
+    ],
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\"><rect width=\"320\" height=\"180\" fill=\"#0d1829\"/><rect x=\"38\" y=\"112\" width=\"28\" height=\"44\" rx=\"4\" fill=\"#38bdf8\"/><rect x=\"80\" y=\"84\" width=\"28\" height=\"72\" rx=\"4\" fill=\"#f59e0b\"/><rect x=\"122\" y=\"54\" width=\"28\" height=\"102\" rx=\"4\" fill=\"#ffffff\" opacity=\"0.85\"/><path d=\"M174 126 Q218 48 286 64\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><circle cx=\"286\" cy=\"64\" r=\"8\" fill=\"#38bdf8\"/></svg>",
+    "preview_img": "/style-previews/pip-simulation.jpg"
+  }
+]

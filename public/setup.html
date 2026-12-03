@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Atur Password — Codepall AI Studio</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#080b14;color:#edf2ff}
+    *{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 0,#172554 0,transparent 55%),#080b14}
+    main{width:min(100%,440px);padding:26px;border:1px solid #27324a;border-radius:22px;background:#101625ef;box-shadow:0 22px 70px #0008}
+    h1{font-size:22px;margin:0 0 8px}.hint{color:#9cabc5;font-size:14px;line-height:1.55;margin:0 0 20px}
+    label{display:block;font-size:13px;margin:0 0 8px}input{width:100%;margin-bottom:14px;padding:14px;border:1px solid #34415c;border-radius:12px;background:#090e19;color:#fff;font-size:16px;outline:none}input:focus{border-color:#72a7ff;box-shadow:0 0 0 3px #3978ff30}
+    button{width:100%;border:0;border-radius:12px;padding:14px;background:#4777f5;color:white;font-weight:700;font-size:15px}
+    .warn{color:#c4d1e6;font-size:12px;line-height:1.55;margin-top:16px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Atur password Codepall</h1>
+    <p class="hint">Buka halaman ini hanya di HP Samsung yang menjalankan Codepall: <code>http://127.0.0.1:3030/setup</code>. Pilih password unik minimal 16 karakter.</p>
+    <form action="/setup" method="post" autocomplete="on">
+      <input type="hidden" name="setupToken" value="__SETUP_TOKEN__">
+      <label for="password">Password baru</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" minlength="16" maxlength="256" required>
+      <label for="confirm">Ulangi password</label>
+      <input id="confirm" name="confirm" type="password" autocomplete="new-password" minlength="16" maxlength="256" required>
+      <button type="submit">Simpan password</button>
+    </form>
+    <p class="warn">Password dikirim hanya lewat koneksi lokal HP ini dan disimpan sebagai hash, bukan teks biasa. Jangan kirim password ke chat atau orang lain.</p>
+  </main>
+</body>
+</html>

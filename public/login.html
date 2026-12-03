@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Masuk — Codepall AI Studio</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#080b14;color:#edf2ff}
+    *{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 0,#172554 0,transparent 55%),#080b14}
+    main{width:min(100%,420px);padding:26px;border:1px solid #27324a;border-radius:22px;background:#101625eF;box-shadow:0 22px 70px #0008}
+    h1{font-size:22px;margin:0 0 8px}.hint{color:#9cabc5;font-size:14px;line-height:1.5;margin:0 0 22px}
+    label{display:block;font-size:13px;margin:0 0 8px}input{width:100%;padding:14px;border:1px solid #34415c;border-radius:12px;background:#090e19;color:#fff;font-size:16px;outline:none}input:focus{border-color:#72a7ff;box-shadow:0 0 0 3px #3978ff30}
+    button{width:100%;margin-top:14px;border:0;border-radius:12px;padding:14px;background:#4777f5;color:white;font-weight:700;font-size:15px}button:disabled{opacity:.6}.status{min-height:22px;color:#ffb4b4;font-size:13px;margin:12px 0 0}.safe{color:#94a3b8;font-size:12px;line-height:1.5;margin-top:16px}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Codepall AI Studio</h1>
+    <p class="hint">Masukkan password untuk membuka studio.</p>
+    <form id="loginForm">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" minlength="16" maxlength="256" required autofocus>
+      <button id="submit" type="submit">Masuk</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="safe">Sesi otomatis berakhir setelah 8 jam. Gunakan hanya di jaringan tepercaya.</p>
+  </main>
+  <script>
+    const form = document.getElementById('loginForm');
+    const status = document.getElementById('status');
+    const submit = document.getElementById('submit');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      status.textContent = '';
+      submit.disabled = true;
+      try {
+        const response = await fetch('/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: document.getElementById('password').value })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Tidak bisa masuk.');
+        location.replace('/');
+      } catch (error) {
+        status.textContent = error.message || 'Tidak bisa masuk.';
+        document.getElementById('password').value = '';
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
